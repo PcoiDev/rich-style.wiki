@@ -41,11 +41,14 @@ print(foreground(presets.red, "Red text"))
 print(background(presets.blue, "Text with blue background"))
 ```
 
-## Rainbow Text
+## Rainbow Text & Random Color
 
 ```py
-from rich_style import rainbow_text
+from rich_style import rainbow_text, random_color
 print(rainbow_text("This is a rainbow text message."))
+
+chosen_color = random_color()
+print(chosen_color("Yes, it's randomized"))
 ```
 
 ## Utility Prints
@@ -74,3 +77,8 @@ mutable("Done!\n")
 
 > [!WARNING]  
 > You can only use a mutable print when it's the last print.
+
+## Gradients
+
+## Color Maps
+

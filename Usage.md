@@ -24,13 +24,14 @@ print(bold("Task List:"))
 print(bullet_list(*tasks))
 ```
 
-## Badckground and Foregrouinds
+## Background and Foregrounds
 
 ```py
-from rich_style import presets, foreground, background
+from rich_style import presets, foreground, background, layers
 
 print(foreground(presets.red, "Red text"))
 print(background(presets.blue, "Text with blue background"))
+print(presets.green("You can also do something like this!", layers.BACKGROUND))
 ```
 
 ```py
